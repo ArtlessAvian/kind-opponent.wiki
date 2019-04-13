@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Advant (pronounced: ad-VAH-nt) was one of the earliest multiplayer games made by DPI. A competitive fighting sim, its minimalistic game mechanics proved easy to learn yet incredibly difficult to master, allowing it to appeal to players in a wide range of age and skill levels. Over time, various changes have been made around the game, yet never on the game.
+Advant (pronounced: ad-VAHNT) was one of the earliest multiplayer games made by DPI. A competitive fighting sim, its minimalistic game mechanics proved easy to learn yet incredibly difficult to master, allowing it to appeal to players in a wide range of age and skill levels. Over time, various changes have been made around the game, yet never on the game.
 
 ## History
 
@@ -14,13 +14,13 @@ No one knows what exactly "DPI" stands for, to the point that even DPI admitted 
 
 ## Influences
 
-Advant's populatiry introduced various changes in society. One of the most notable was the introduction of the word "Advantage", which referred to the player's current strength in battle but has been adopted by popular use to mean "favourable situation or position".
+Advant's popularity introduced various changes in society. One of the most notable was the introduction of the word "Advantage", which referred to the player's current strength in battle but has been adopted by popular use to mean "favourable situation or position".
 
-Due to its popularity and portability, the game Advant can be found virutally everywhere. It is even sometimes used to settle disputes, replacing and reviving the archaic form of duels.
+Due to its popularity and portability, the game Advant can be found virtually everywhere. It is even sometimes used to settle disputes, replacing and reviving the archaic form of duels.
 
 ## Similar Games
 
-Advant's system of limiting the player to one-on-one combat with only four available moves has been adopted by many games, creating essentially a genre of Advant-like games. One of the most notable examples is the Pokemon franchise, which provided comprehensive worldbuilding, character progression, and expanded upon the four-move system by allowing players to swap out moves between battles.
+Advant's system of limiting the player to one-on-one combat with only four available moves has been adopted by many games, creating essentially a genre of Advant-like games. One of the most notable examples is the Pokemon franchise, which provided singleplayer with comprehensive worldbuilding, character progression, and expanded upon the four-move system by allowing players to swap out moves between battles.
 
 ## Server Architecture
 
